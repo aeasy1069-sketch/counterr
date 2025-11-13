@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>counter</title>
+  <style>
+    
+    *{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+ background: #9FC2FF;
+}
+.container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 70vh;
+  text-align: center;
+  color: #000;
+}
+.content{
+ background-color: #365CB4 ;
+ width: 200px;
+ height: 250px;
+ margin-top: 5px;
+ padding: 35px 15px;
+ border-top-left-radius: 35px;
+ border-top-right-radius: 35px;
+ border-bottom-left-radius: 100px;
+  border-bottom-right-radius:100px;
+  border: 5px dashed #63A1F3;
+  position: relative;
+}
+.time{
+  background-color: #000000;
+  color: #3B84BF;
+  border-radius: 15px;
+ 
+  
+}
+.time #counter{
+  text-align: end;
+  padding-right: 20px;
+  font-size: 30px;
+  border: 1px dashed #439EDE;
+  border-radius: 15px;
+}
+#demo{
+  font-size: 30px;
+}
+.display{
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 5px;
+}
+.display h6{
+  font-family: sans-serif;
+  padding: 0px 10px;
+  font-size: 12px;
+  font-weight: 900;
+  
+}
+.click{
+  position: relative;
+  height: 70px;
+  display: flex;
+  justify-content: center;
+  
+}
+.btn2{
+  position: absolute;
+  top: 0;
+  right: 10px;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+ /* cursor: pointer;*/
+  border: 3px solid #000;
+  background-color: #000000;
+  box-shadow: 0 0 50px #000000;
+    border:  2px dashed #5192E9;
+}
+.btn1{
+  background-color: #000000;
+
+  position: absolute;
+  top: 30px;
+  width: 70px;
+  height: 70px;
+    border-radius: 50%;
+    border: 2px solid #000000;
+        border-radius: 50%;
+ /* cursor: pointer;*/
+  border:  5px dashed  #5192E9;
+}
+
+.btn1:active ,.btn2:active {
+  background-color: #3273C5;
+  
+}
+button{
+  margin: 8px;
+  background-color: transparent;
+  color: #000;
+  outline: none;
+  padding: 5px;
+  border-radius: 10px;
+    cursor: pointer;
+    border: 3px solid  #3795D9;
+    font-size: 15px;
+    font-family: sans-serif;
+    font-weight: 900;
+    transition: 0.25;
+    justify-content: space-between;
+
+    display: flex;
+    flex-direction: row-reverse;
+    box-shadow: 1px 1px 1px 2px #000000 ;
+}
+    button:hover{
+      background-color: #3281CE 
+      
+}
+.croub-btn{
+  flex-wrap: wrap;
+  position: relative;
+  top: 15px;
+  padding: 0 15px;
+  margin-top: 25px;
+  justify-content: center;
+  display: flex;
+     
+    flex-direction: row-reverse; 
+
+ 
+}
+croub-btn ,#click1{
+background:#E48FE3;
+  
+  
+}
+#demo{
+  position: absolute;
+  font-size: 11px;
+  color :#71A0DF;
+  top: 14px;
+  width: 60px;
+  left: 35%;
+  
+  
+}
+h4{
+  color :#0854BA;
+  text-align: center;;
+margin-top: 20px;
+margin: 5px 7px;
+ font-size: 30px;
+ word-spacing: 5px;
+border: 4px double #2E76D5;
+background: #A0C8FF;
+text-shadow: 1px 1px 2px #1E4E99;
+box-shadow: 1px 1px 1px 2px #2E68C2;
+}
+
+    
+  </style>
+</head>
+
+<body>
+    <h4>💙 البَاقِياتُ الصَّالِحَاتِ💙  </h4>
+  <div class="croub-btn">
+<button id="clik1">سُبحَانَ اللّٰه  </button>
+<button id="clik2">الحَمْدُ للّٰه </button>
+
+<button id="clik3">اللّٰهُ أكبر </button>
+<button id="clik4"> لا إلاه إلا اللّٰه</button>
+</div>
+<div class="container">
+  <div class="content">
+    <h6 id="demo"></h6>
+    <div class="time" id="time">
+      <h1 id="counter">0</h1>
+    </div>
+    <div class="display">
+      <h6>count</h6>
+   <h6>Rest</h6>
+    </div>
+    <div class="click">
+      <botton  class="btn1"id="click"> </botton>
+      <botton  class="btn2" id="return"></botton>
+    </div>
+  </div>
+  
+  
+  
+</div>
+<script>
+  
+  let click = document.getElementById('click')
+let retern =document.getElementById('return')
+let conter=document.getElementById('counter')
+let btn1=document.getElementById('clik1')
+let btn2=document.getElementById('clik2')
+let btn3=document.getElementById('clik3')                    
+let btn4=document.getElementById('clik4')
+let count=0;
+click.onclick=function () {
+ count++;conter.textContent=count;
+}
+retern.onclick=function () {
+ count=0;
+ conter.textContent=count;
+}
+clik1.onclick=function () {
+  document.getElementById('demo').innerHTML='سُبحَانَ اللّٰه '
+  count=0;
+   conter.textContent=count;
+   if (count===10) {
+   
+   }
+}
+clik2.onclick=function () {
+  document.getElementById('demo').innerHTML='الحَمْدُ للّٰه '
+  count=0;
+   conter.textContent=count;
+}
+clik3.onclick=function () {
+  document.getElementById('demo').innerHTML='اللّٰهُ أكبر '
+count=0;
+   conter.textContent=count;
+  
+}
+clik4.onclick=function () {
+  document.getElementById('demo').innerHTML='لا إلاه إلا اللّٰه'
+
+  count=0;
+   conter.textContent=count;
+}
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*let click=document.getElementById('click');
+
+let retern=document.getElementById('return');
+let conter=document.getElementById('counter') ;
+let demo=document.getElementById('demo');
+
+let arr=[ 'سُبحَانَ اللّٰه  ' ,'الحَمدُللّٰه ' ,' لا الاهَ إلا اللّٰه ' ,'اللّٰهُ أكبر ']
+
+demo.innerHTML=arr[0];
+let conttr=0;
+let arrcont=0;
+const count=0;
+
+conter.innerHTML=${conttr};
+click.onclick=function () {
+conter.innerHTML=${++conttr};
+arrcont++;
+if (arrcont===34) {
+  demo.innerHTML=arr[1]
+    
+}
+
+if (arrcont===67) {
+  demo.innerHTML=arr[3]
+  
+}
+if (arrcont===100) {
+  demo.innerHTML=arr[2]
+
+}
+if (arrcont>100) {
+  demo.innerHTML=arr[0]
+  
+}
+}
+retern.onclick=function () {
+ conter.textContent=count;
+   demo.innerHTML=arr[0]
+}
+
+*/ 
+</script>
+</body>
+
+</html>
